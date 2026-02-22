@@ -53,12 +53,6 @@ ipython_config.py
 .env.local
 .env.*.local
 
-# Model files and outputs
-output/
-*.zip
-t5-query-rewriter-final/
-query-wellformedness-master/
-
 # Large model files
 *.pt
 *.pth
@@ -94,8 +88,6 @@ Thumbs.db
 *.swo
 *~
 
-# User-specific files
-/Users/anayagarde
 
 # API Keys (security)
 **/api_key.txt
