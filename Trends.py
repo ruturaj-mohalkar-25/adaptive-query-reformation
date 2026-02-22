@@ -84,7 +84,7 @@ def infer_context_from_trends(query, api_key, geo="US"):
 
 # ---------- test ----------
 if __name__ == "__main__":
-    API_KEY = "bbc5ace3aed5f02bcbd6affac66a496ed78fb1dd31f96cdbfffdcabf39bb0d0a"
+    API_KEY = "api-key"
 
     queries = [
         "Tell me more about Tesla",

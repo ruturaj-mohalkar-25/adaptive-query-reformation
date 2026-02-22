@@ -1,3 +1,106 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# Environments
+.env
+.env.local
+.env.*.local
+
+# Model files and outputs
 output/
-output/
-output/ /Users/anayagarde
+*.zip
+t5-query-rewriter-final/
+query-wellformedness-master/
+
+# Large model files
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.h5
+*.ckpt
+*.pkl
+*.joblib
+
+# Dataset files
+*.tsv
+*.csv
+data/
+datasets/
+
+# Logs
+*.log
+logs/
+wandb/
+
+# OS files
+.DS_Store
+Thumbs.db
+*~
+.Spotlight-V100
+.Trashes
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# User-specific files
+/Users/anayagarde
+
+# API Keys (security)
+**/api_key.txt
+**/secrets.json
+**/credentials.json
+
+# Streamlit
+.streamlit/
