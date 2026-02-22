@@ -95,13 +95,10 @@ adaptive-query-reformulation/
 │   └── model.safetensors
 │
 ├── output/distilroberta/         # Fine-tuned classifier
-│   ├── config.json
-│   ├── tokenizer.json
-│   ├── model.safetensors
-│   └── routing_threshold.json
-│
-└── docs/
-    └── CSCI_544_Project_Report.pdf
+    ├── config.json
+    ├── tokenizer.json
+    ├── model.safetensors
+    └── routing_threshold.json
 ```
 
 ---
